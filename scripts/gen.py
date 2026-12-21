@@ -162,14 +162,18 @@ def header():
 
 # ---------- Cabeçalhos de seção: um elemento da tabela periódica ----------
 def section(name, z, sym, elem, label, sub, color):
-    w, h = 1200, 112
+    # fundo escuro próprio: fica legível no tema claro e no escuro do GitHub
+    w, h = 1200, 124
     body = f"""
-<rect x="2" y="6" width="100" height="100" rx="12" fill="{CARD}" stroke="{color}" stroke-width="2.5"/>
-<text x="14" y="30" font-family="{MONO}" font-size="15" fill="{color}">{z}</text>
-<text x="52" y="74" text-anchor="middle" font-family="{HEAD}" font-size="32" fill="{TEXT}">{esc(sym)}</text>
-<text x="52" y="96" text-anchor="middle" font-family="{SANS}" font-size="12" fill="{TEXT2}">{esc(elem)}</text>
-<text x="132" y="58" font-family="{HEAD}" font-size="26" fill="{TEXT}">{esc(label)}</text>
-<text x="133" y="90" font-family="{MONO}" font-size="16" fill="{MUTED}">{esc(sub)}</text>
+<clipPath id="c"><rect width="{w}" height="{h}" rx="18"/></clipPath>
+<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="18" fill="{BG}" stroke="{BORDER}"/>
+<g clip-path="url(#c)">{grid(w, h, step=31, op=0.22)}</g>
+<rect x="12" y="12" width="100" height="100" rx="12" fill="{CARD}" stroke="{color}" stroke-width="2.5"/>
+<text x="24" y="36" font-family="{MONO}" font-size="15" fill="{color}">{z}</text>
+<text x="62" y="80" text-anchor="middle" font-family="{HEAD}" font-size="32" fill="{TEXT}">{esc(sym)}</text>
+<text x="62" y="102" text-anchor="middle" font-family="{SANS}" font-size="12" fill="{TEXT2}">{esc(elem)}</text>
+<text x="142" y="64" font-family="{HEAD}" font-size="26" fill="{TEXT}">{esc(label)}</text>
+<text x="143" y="96" font-family="{MONO}" font-size="16" fill="{MUTED}">{esc(sub)}</text>
 """
     save(name, svg(w, h, body, f"{sym} · {label}"))
 
