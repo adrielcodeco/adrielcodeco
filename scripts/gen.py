@@ -184,7 +184,7 @@ def numeros():
     cols = [
         ("18+", "anos", "de experiência em software", GREEN),
         ("Full stack", "", "web, mobile, desktop, APIs e serviços", BLUE),
-        ("10", "produtos", "criados na CO2 Lab, 3 já lançados", ORANGE),
+        ("12+", "linguagens", "de C# e VB.NET a Go e TypeScript", ORANGE),
     ]
     gap = 24
     cw = (w - 2 * gap) / 3
@@ -194,7 +194,7 @@ def numeros():
         parts.append(f'<rect x="{x+1}" y="1" width="{cw-2}" height="{h-2}" rx="14" fill="{SURF}" stroke="{BORDER}"/>')
         parts.append(f'<text x="{x+32}" y="90" font-family="{SANS}" font-size="56" font-weight="800" fill="{color}">{esc(big)}<tspan font-family="{SANS}" font-size="24" font-weight="700" fill="{TEXT}" dx="14">{esc(unit)}</tspan></text>')
         parts.append(f'<text x="{x+32}" y="130" font-family="{SANS}" font-size="18" fill="{TEXT2}">{esc(small)}</text>')
-    save("numeros.svg", svg(w, h, "\n".join(parts), "18+ anos de experiência; full stack: web, mobile, desktop, APIs e serviços; 10 produtos criados na CO2 Lab, 3 já lançados"))
+    save("numeros.svg", svg(w, h, "\n".join(parts), "18+ anos de experiência; full stack: web, mobile, desktop, APIs e serviços; 12+ linguagens, de C# e VB.NET a Go e TypeScript"))
 
 
 # ---------- Cartões de produto ----------

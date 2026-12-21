@@ -9,7 +9,7 @@
 
 ## <img src="./profile/sobre.svg?v=2" width="100%" alt="Eu · Sobre mim">
 
-<img src="./profile/numeros.svg?v=4" width="100%" alt="18+ anos de experiência; full stack: web, mobile, desktop, APIs e serviços; 10 produtos criados na CO2 Lab, 3 já lançados">
+<img src="./profile/numeros.svg?v=5" width="100%" alt="18+ anos de experiência; full stack: web, mobile, desktop, APIs e serviços; 12+ linguagens, de C# e VB.NET a Go e TypeScript">
 
 Sou fundador da **[CO2 Lab](https://co2lab.io)**, um software studio brasileiro que funciona como um laboratório de ideias. Lidero o desenvolvimento de todos os produtos, da especificação à operação, com agentes de IA.
 
@@ -19,7 +19,7 @@ Antes disso foram 18 anos em software, a maior parte em meios de pagamento de al
 <summary><b>Experiência profissional</b></summary>
 <br>
 
-- **Founder & CEO — CO2 Lab** (2020–hoje) · Software studio com 10 produtos próprios, entre eles MIF, Polvo Cloud e Anchors.
+- **Founder & CEO — CO2 Lab** (2020–hoje) · Software studio com produtos próprios, entre eles MIF, Polvo Cloud e Anchors.
 - **Head of Technology — OKTO** (2024–2026) · Instituição de pagamento autorizada pelo Banco Central. Liderei a reconstrução do core bancário (3 times, ~20 pessoas, no ar em 4 meses) e a migração do backend de Node.js para Go: latência caiu para menos da metade, erros caíram mais de 90% e a plataforma passou pelo pico da Copa do Mundo 2026 sem falhas.
 - **Head de Tecnologia — StratUp Tech** (2024) · Plataforma de Open Finance Brasil: servidor de autorização OpenID/FAPI, consentimentos, métricas e backoffice.
 - **Solution Architect / Tech Lead — FCamara** (2020–2024) · Plataforma de Open Finance OpenX, vendida a bancos e instituições de pagamento. Levei a iniciação de pagamentos a uma das primeiras certificações do mercado e conduzi integrações de clientes como BTG Pactual, Banco Pan e Dock.
