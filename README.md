@@ -1,4 +1,4 @@
-<a href="https://co2lab.io"><img src="./profile/header.svg" width="100%" alt="Adriel Codeço — Founder & CEO da CO2 Lab, Head de Tecnologia e Solution Architect"></a>
+<a href="https://co2lab.io"><img src="./profile/header.svg?v=2" width="100%" alt="Adriel Codeço — Founder & CEO da CO2 Lab, Head de Tecnologia e Solution Architect"></a>
 
 <p align="center">
   <a href="https://github.com/co2-lab"><img src="https://img.shields.io/badge/GitHub-co2--lab-00cc6a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub da CO2 Lab"></a>
@@ -7,9 +7,9 @@
   <a href="mailto:codeco@outlook.com"><img src="https://img.shields.io/badge/E--mail-Escrever-fb923c?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"></a>
 </p>
 
-## <img src="./profile/sobre.svg" width="100%" alt="Eu · Sobre mim">
+## <img src="./profile/sobre.svg?v=2" width="100%" alt="Eu · Sobre mim">
 
-<img src="./profile/numeros.svg" width="100%" alt="18+ anos de experiência; −90% de erros na migração de Node.js para Go; 10 produtos criados na CO2 Lab, 3 já lançados">
+<img src="./profile/numeros.svg?v=2" width="100%" alt="18+ anos de experiência; −90% de erros na migração de Node.js para Go; 10 produtos criados na CO2 Lab, 3 já lançados">
 
 Sou fundador da **[CO2 Lab](https://co2lab.io)**, um software studio brasileiro que funciona como um laboratório de ideias. Lidero o desenvolvimento de todos os produtos, da especificação à operação, com agentes de IA.
 
@@ -28,13 +28,13 @@ Antes disso foram 18 anos em software, a maior parte em meios de pagamento de al
 
 </details>
 
-## <img src="./profile/produtos.svg" width="100%" alt="Pd · Produtos da CO2 Lab">
+## <img src="./profile/produtos.svg?v=2" width="100%" alt="Pd · Produtos da CO2 Lab">
 
 Tudo o que está em **[github.com/co2-lab](https://github.com/co2-lab)** foi criado por mim. Cada produto começa por uma especificação, e o desenvolvimento é feito com agentes de IA a partir dela.
 
-<a href="https://mif.finance"><img src="./profile/mif.svg" width="100%" alt="MIF — gestão financeira para famílias, com IA"></a>
-<a href="https://polvocloud.dev"><img src="./profile/polvo.svg" width="100%" alt="Polvo Cloud — central de controle para agentes de IA"></a>
-<a href="https://anchors.co2lab.io"><img src="./profile/anchors.svg" width="100%" alt="Anchors — framework de desenvolvimento orientado a especificação para agentes de IA"></a>
+<a href="https://mif.finance"><img src="./profile/mif.svg?v=2" width="100%" alt="MIF — gestão financeira para famílias, com IA"></a>
+<a href="https://polvocloud.dev"><img src="./profile/polvo.svg?v=2" width="100%" alt="Polvo Cloud — central de controle para agentes de IA"></a>
+<a href="https://anchors.co2lab.io"><img src="./profile/anchors.svg?v=2" width="100%" alt="Anchors — framework de desenvolvimento orientado a especificação para agentes de IA"></a>
 
 | No laboratório | Status | O que é |
 |---|---|---|
@@ -44,7 +44,7 @@ Tudo o que está em **[github.com/co2-lab](https://github.com/co2-lab)** foi cri
 | **Bavel** | em desenvolvimento | Interpretador poliglota: um único núcleo que executa várias linguagens no mesmo programa. |
 | **Jogos** | em desenvolvimento | Polygons World (RPG tático 2D multiplayer) e outros jogos multiplayer competitivos. |
 
-## <img src="./profile/opensource.svg" width="100%" alt="Os · Código aberto">
+## <img src="./profile/opensource.svg?v=2" width="100%" alt="Os · Código aberto">
 
 | Projeto | O que faz |
 |---|---|
@@ -54,12 +54,12 @@ Tudo o que está em **[github.com/co2-lab](https://github.com/co2-lab)** foi cri
 | [**openid-certification-automation**](https://github.com/adrielcodeco/openid-certification-automation) | Automação das suítes de certificação OpenID Connect e FAPI, localmente e em CI/CD. |
 | [**openbanking-br-certification-automation**](https://github.com/adrielcodeco/openbanking-br-certification-automation) | Automação da certificação do Open Banking Brasil. |
 
-## <img src="./profile/tecnologias.svg" width="100%" alt="Te · Tecnologias">
+## <img src="./profile/tecnologias.svg?v=2" width="100%" alt="Te · Tecnologias">
 
-<img src="./profile/stack.svg" width="100%" alt="Go, Node.js, TypeScript, C#/.NET, Python, AWS, Kubernetes, Docker, PostgreSQL, DynamoDB, Pix, Open Finance, OpenID/FAPI, Claude, Gemini, OpenAI, MCP, React, Next.js, React Native">
+<img src="./profile/stack.svg?v=2" width="100%" alt="Go, Node.js, TypeScript, C#/.NET, Python, AWS, Kubernetes, Docker, PostgreSQL, DynamoDB, Pix, Open Finance, OpenID/FAPI, Claude, Gemini, OpenAI, MCP, React, Next.js, React Native">
 
-## <img src="./profile/contato.svg" width="100%" alt="Co · Contato">
+## <img src="./profile/contato.svg?v=2" width="100%" alt="Co · Contato">
 
 Estou aberto a novas oportunidades como Head de Tecnologia, Solution Architect ou Tech Lead, principalmente em pagamentos, fintech e IA. Para falar da CO2 Lab ou dos produtos, escreva para contato@co2lab.io. Para falar comigo, use o [LinkedIn](https://www.linkedin.com/in/adriel-codeco-3b057b21) ou o e-mail codeco@outlook.com.
 
-<a href="https://co2lab.io"><img src="./profile/footer.svg" width="100%" alt="CO2 Lab — um laboratório de ideias"></a>
+<a href="https://co2lab.io"><img src="./profile/footer.svg?v=2" width="100%" alt="CO2 Lab — um laboratório de ideias"></a>
