@@ -9,7 +9,7 @@
 
 ## <img src="./profile/sobre.svg?v=2" width="100%" alt="Eu · Sobre mim">
 
-<img src="./profile/numeros.svg?v=2" width="100%" alt="18+ anos de experiência; −90% de erros na migração de Node.js para Go; 10 produtos criados na CO2 Lab, 3 já lançados">
+<img src="./profile/numeros.svg?v=3" width="100%" alt="18+ anos de experiência; 12+ linguagens, de C# e VB.NET a Go e TypeScript; 10 produtos criados na CO2 Lab, 3 já lançados">
 
 Sou fundador da **[CO2 Lab](https://co2lab.io)**, um software studio brasileiro que funciona como um laboratório de ideias. Lidero o desenvolvimento de todos os produtos, da especificação à operação, com agentes de IA.
 
